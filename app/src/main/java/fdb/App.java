@@ -3,7 +3,7 @@
  */
 package fdb;
 
-import java.io.IOException;
+import fdb.dt.FdbManager;
 
 public class App {
     public String getGreeting() {
